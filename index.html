@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+    <style>
+        i:first-child {
+            color: blue;
+        }
+
+        i:nth-child(2) {
+            color: red;
+            font-size: 32px;
+        }
+
+        i:nth-child(3) {
+            color: yellow;
+            font-size: 0.5rem;
+        }
+
+        #traffic {
+            background-color: red;
+            text-align: center;
+            text-orientation: center;
+            align-items: center;
+            align-content: center;
+            border: 1px solid transparent;
+            border-radius: 5px;
+            display: inline-block;
+            padding: 0.2em;
+            transition: background-color 0.5s ease;
+
+        }
+
+        #traffic:hover {
+            background-color: yellow;
+            box-shadow: ;
+        }
+
+        #traffic>i {
+            /* position: relative; */
+            /* top: 100%; */
+            transform: translateY(10%);
+        }
+    </style>
+</head>
+
+<body>
+
+    <i class="material-icons">cloud</i>
+    <i class="material-icons">favorite</i>
+    <i class="material-icons">attachment</i>
+    <i class="material-icons">computer</i>
+    <span id="traffic">
+
+        <i class="material-icons">traffic</i>
+    </span>
+
+</body>
+
+</html>
